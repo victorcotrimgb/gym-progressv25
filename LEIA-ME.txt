@@ -1,0 +1,8 @@
+GYM PROGRESS PRO - V25
+
+Correções:
+- Texto do círculo de evolução reduzido e ajustado para não ultrapassar o espaço.
+- Todos os dias da barra semanal são clicáveis.
+- Ao tocar em um dia, o app abre diretamente a aba Análises/Resumo naquela data.
+- Dias sem sessão também podem ser selecionados e mostram que não houve treino registrado.
+- Dados locais da V24 são preservados.
